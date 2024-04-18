@@ -4,19 +4,23 @@ You can edit `~/.config/superfile/config.toml`
 
 example:
 I want to enable metadata plugin
+
 Please make sure you have installed the Requirements of this plugin.
-After that just edit `~/.config/superfile/config.toml`
+
+After that edit `config.json` using your preferred editor:
+
+```
+$EDITOR ~/.config/superfile/config.json
+```
+
+and change:
 
 ```toml
-# ...
 metadata = false
-# ...
 ```
 to
 ```toml
-# ...
 metadata = true
-# ...
 ```
 
 ## Metdata
