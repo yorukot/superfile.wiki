@@ -21,5 +21,7 @@ metadata = true
 
 ## Metdata
 description: Show more detailed metadata
+
 Requirements: `exiftool`
+
 name in config.toml: `metadata`
