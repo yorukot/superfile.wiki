@@ -23,8 +23,8 @@ to
 metadata = true
 ```
 
-# Plugins List
-## Metdata
+# Plugins list
+### Metdata
 description: Show more detailed metadata
 
 Requirements: `exiftool`
