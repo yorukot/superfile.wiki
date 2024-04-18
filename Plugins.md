@@ -23,6 +23,7 @@ to
 metadata = true
 ```
 
+# Plugins List
 ## Metdata
 description: Show more detailed metadata
 
