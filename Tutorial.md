@@ -115,4 +115,4 @@ You can press `ctrl+d` to delete file (The deletion here is not direct deletion 
 If you want to decompress or compress you can press `ctrl+r` to compress and `ctrl+e` to decompress
 
 (sorry this video have a little bit lag)
-[Screencast from 2024-04-18 16-01-55.webm](https://github.com/MHNightCat/superfile/assets/107802416/d0770b3f-025e-40c9-ad3f-8b2adaf1c6c5)
+[demo video](https://github.com/MHNightCat/superfile/assets/107802416/d0770b3f-025e-40c9-ad3f-8b2adaf1c6c5)
