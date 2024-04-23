@@ -101,18 +101,35 @@ First, let me teach you how to create a file. You can press `c` to create a file
 
 Then if you want to rename it, press `r` and it will name the location of your cursor.
 
-If you want to copy, you can press `ctrl+c` and the copied file list will be displayed in the clipboard(lower right corner).
+If you want to copy, you can press `ctrl+c` and the copied file list will be displayed in the clipboard (lower right corner).
 
-If you want to cut, press `ctrl+x`
+If you want to cut, press `ctrl+x`.
 
 > [!TIP]  
 > The copy here will actually be copied to the clipboard of your system.
 
-Your copy process will be displayed in the processbar (lower left corner)
+Your copy process will be displayed in the processbar (lower left corner).
 
-You can press `ctrl+d` to delete file (The deletion here is not direct deletion but will be placed in the trash can.).But when you use an external hard drive, it will be deleted directly.
+You can press `ctrl+d` to delete file (The deletion here is not direct deletion but will be placed in the trash can.). But when you use an external hard drive, it will be deleted directly.
 
-If you want to decompress or compress you can press `ctrl+r` to compress and `ctrl+e` to decompress
+If you want to decompress or compress you can press `ctrl+r` to compress and `ctrl+e` to decompress.
 
-(sorry this video have a little bit lag)
+To open a file with an editor, press `e`.
+
+To open the current directory with an editor, press `E`.
+
+To change the default editor, you can set the `EDITOR` environment variable in your terminal. For example:
+
+```bash
+EDITOR=nvim
+```
+
+
+This will set Neovim as your default editor. After setting this, the specified editor will be used when opening files with the `e` or `E` key bindings.
+
+> [!WARNING]
+> If your editor does not support opening the current directory with an editor, you may encounter an error when pressing `E`.
+
+(Sorry, this video has a little bit of lag)
 [demo video](https://github.com/MHNightCat/superfile/assets/107802416/d0770b3f-025e-40c9-ad3f-8b2adaf1c6c5)
+
