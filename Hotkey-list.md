@@ -1,11 +1,11 @@
 ## General
 
-| Function        | Key                      | Variable name |
-| --------------- | ------------------------ | ------------- |
-| Start SuperFile | `spf`                    |               |
-| Reload          | press any key can reload |               |
-| Quit            | `esc`, `q`               | `quit`        |
-| Open help menu(hotkeylist)               | `?`                      | `open_help_menu`|
+| Function                   | Key                      | Variable name    |
+| -------------------------- | ------------------------ | ---------------- |
+| Start SuperFile            | `spf`                    |                  |
+| Reload                     | press any key can reload |                  |
+| Quit                       | `esc`, `q`               | `quit`           |
+| Open help menu(hotkeylist) | `?`                      | `open_help_menu` |
 
 ## Panel navigation
 
