@@ -4,3 +4,4 @@ Welcome to the superfile wiki!
 - [Hotkey list](https://github.com/MHNightCat/superfile/wiki/Hotkey-list)
 - [Plugins](https://github.com/MHNightCat/superfile/wiki/Plugins)
 - [Custom your theme](https://github.com/MHNightCat/superfile/wiki/Theme)
+- [Custom your style](https://github.com/MHNightCat/superfile/wiki/Style)
