@@ -31,7 +31,7 @@
 | Return to parent folder                             | `h`, `backspace`           | `parent_folder`                                                           |
 | Select all items in focused file panel              | `ctrl+a`                   | `file_panel_select_all_item`(only works in selection mode)                |
 | Select with your course                             | `shift+up`, `K`(shift+k)   | `file_panel_select_mode_item_select_up`(only works in selection mode)     |
-| Select with your course                             | `shift+left`, `J`(shift+j) | `file_panel_select_mode_items_select_down`(only works in selection mode)   |
+| Select with your course                             | `shift+left`, `J`(shift+j) | `file_panel_select_mode_item_select_down`(only works in selection mode)   |
 | Select the item where the current cursor is located | `enter`, `l`               | `file_panel_select_mode_item_single_select`(only works in selection mode) |
 | Toggle dot file display                             | `ctrl+h`                   | `toggle_dot_file`                                                         |
 | Toggle active search bar                            | `ctrl+f`                   | `search_bar`                                                              |
