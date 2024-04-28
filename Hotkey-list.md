@@ -49,11 +49,11 @@
 | Copy file or folder (or both)              | `ctrl+c`     | `copy_single_item`(normal mode) <br> `file_panel_select_mode_item_copy`(select mode) |
 | Cut file or folder (or both)               | `ctrl+x`     | `file_panel_select_mode_item_cut`                                                    |
 | Paste all items in your clipboard          | `ctrl+v`     | `paste_item`                                                                         |
-| Open file with your default application    | `enter`, `l` | `select_item`(select mode)                                                           |
+| Open file with your default application    | `enter`, `l` | `select_item`                                                      |
 | Open file with your default editor         | `e`          | `oepn_file_with_editor`(normal node)                                                 |
 | Open current directory with default editor | `E`(shift+e) | `current_directory_with_editor`(normal node)                                         |
 
-## Special
+## Pop up modal
 
 | Function                                                                   | Key             | Variable name |
 | -------------------------------------------------------------------------- | --------------- | ------------- |
