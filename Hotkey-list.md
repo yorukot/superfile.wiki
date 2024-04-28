@@ -18,7 +18,7 @@
 | Focus on the previous file panel                   | `shift+left`, `H`(shift+h) | `previous_file_panel`   |
 | Focus on the processbar panel                      | `p`                        | `focus_on_process_bar`  |
 | Focus on the sidebar                               | `b`                        | `focus_on_side_bar`     |
-| Focus on the metadata panel                        | `m`                        | `focus_on_meta_data`    |
+| Focus on the metadata panel                        | `m`                        | `focus_on_metadata`     |
 
 ## Panel movement
 
