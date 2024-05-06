@@ -10,7 +10,7 @@ Please make sure you have installed the Requirements of this plugin.
 After that edit `config.json` using your preferred editor:
 
 ```
-$EDITOR ~/.config/superfile/config.json
+$EDITOR ~/.config/superfile/config.toml
 ```
 
 and change:
