@@ -2,6 +2,9 @@
 You can transparent your background.
 This only work when your terminal already have transparent.
 
+> [!TIP]
+> If your os is MacOs the file path should be in the `~/Library/Application Support/superfile/config.toml`
+
 Change `~/.config/superfile/config.toml`
 ```toml
 # ...
