@@ -1,5 +1,8 @@
 # How to enable plugin
 
+> [!TIP]
+> If your os is MacOs the file path should be in the `~/Library/Application Support/superfile/hotkeys.toml`
+
 You can edit `~/.config/superfile/config.toml`
 
 example:
