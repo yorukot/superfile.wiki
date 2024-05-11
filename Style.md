@@ -13,7 +13,7 @@ transparent_backgroun = false
 # Border style
 You can change border style in the `~/.config/superfile/config.toml`
 
-Recommand border style:
+Recommended border style:
 
 ```toml
 # ...
