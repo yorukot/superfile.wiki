@@ -63,7 +63,7 @@ If you want to clear the current search, you can press `ctrl+c` or `esc`
 
 ### File selection mode movement
 
-You might be think what is selection mode?
+You might be thinking what is selection mode?
 
 That's really easy!This mode is similar to Vim's Visual.But select file or folder instead of code.
 
