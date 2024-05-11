@@ -72,7 +72,7 @@ After selecting, you will be able to perform [file operations](#file-operations)
 First to enter this mode you can press `v`. To return to browse mode the same is done by pressing `v`
 
 > [!TIP]
-> The following operations can only be performed in Selecte mode,You can see the current mode in the lower right corner of the file panel
+> The following operations can only be performed in Select mode,You can see the current mode in the lower right corner of the file panel
 
 After entering you can use the same shortcut as [file panel movement](#file-panel-movement) to move.
 
