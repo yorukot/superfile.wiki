@@ -12,7 +12,7 @@ Afterwards if you want to exit just press `q` or `esc`.
 ### Navigation
 You can put focus on the sidebar by pressing `b`.
 
-Press `p` to focus the progressbar.
+Press `p` to focus the processbar.
 
 Press `m` to focus on metadata.
 
