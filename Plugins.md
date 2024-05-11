@@ -24,7 +24,7 @@ metadata = true
 ```
 
 # Plugins list
-## Metdata
+## Metadata
 description: Show more detailed metadata
 
 Requirements: `exiftool`
