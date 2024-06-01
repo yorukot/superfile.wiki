@@ -1,3 +1,5 @@
+#New wiki: https://superfile.netlify.app/configure/enable-plugin/
+
 # How to enable plugin
 
 > [!TIP]
