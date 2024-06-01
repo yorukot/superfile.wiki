@@ -1,3 +1,5 @@
+# New wiki: https://superfile.netlify.app/configure/superfile-config/
+
 # Transparent background
 You can transparent your background.
 This only work when your terminal already have transparent.
