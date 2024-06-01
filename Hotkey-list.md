@@ -1,3 +1,5 @@
+# New wiki: https://superfile.netlify.app/list/hotkey-list/
+
 ## General
 
 | Function                   | Key                      | Variable name    |
