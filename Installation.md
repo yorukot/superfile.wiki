@@ -1,1 +1,0 @@
-# New wiki: https://superfile.netlify.app/getting-started/installation/
